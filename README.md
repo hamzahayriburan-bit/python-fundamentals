@@ -22,8 +22,8 @@ Requirements: Python 3.6 or later (for f-strings). No third-party packages are r
 Clone the repository and run an example:
 
 ```powershell
-git clone https://github.com/hamzahayriburan-bit/python-temelleri.git
-cd python-temelleri
+git clone https://github.com/hamzahayriburan-bit/python-fundamentals.git
+cd python-fundamentals
 python variables.py
 ```
 
