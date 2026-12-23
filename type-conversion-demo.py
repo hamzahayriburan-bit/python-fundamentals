@@ -1,17 +1,15 @@
 '''
+      Area of a circle          : πr²
+      Circumference of a circle : 2πr
 
-      Daire Alanı       :  πr²
-      Daire Çevresi     :  2πr
-
-      * Yarı çap verilen bır dairenin alanını ve çevresini
-      hesaplayanız (r: 3.14)
-      
+      Calculate the area and circumference of a circle
+      with a given radius, using 3.14 for π.
 '''
 pi = 3.14
 
-r = float(input("Yarı Çap: "))
+r = float(input("Radius: "))
 
-alan = pi * (r ** 2)
-cevre = 2 * pi * r
+area = pi * (r ** 2)
+circumference = 2 * pi * r
 
-print("Alan: " + str(alan) + " Çevre: " + str(cevre))
+print("Area: " + str(area) + " Circumference: " + str(circumference))
