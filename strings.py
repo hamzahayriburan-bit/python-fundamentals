@@ -1,19 +1,19 @@
-name = "John" # Index numaralari her zaman 0'dan baslar. Yani, "J" karakteri 0. index numarasina sahiptir.
-surname = "Doe" # Index numaralarinda bu sefer sagdan sola dogru sayim yapilirsa. Yani, "e" karakteri -1,-2,-3... index numarasina sahiptir.
-age = 36 
+name = "John"  # Indexing starts at 0: "J" is at index 0.
+surname = "Doe"  # Negative indices count from the end: "e" is at -1.
+age = 36
 
 greeting = "My name and surname is " + name + " " + surname + " and \nI am " + str(age) + " years old."
-length = len(greeting) # Stringin uzunlugunu hesaplar ve length degiskenine atar.
+length = len(greeting)  # Calculates the length of the string.
 
 
 # print(greeting)
-# print(greeting[0]) # Index numarasi 0 olan karakteri ekrana yazdirir.
-# print(greeting[1]) # Index numarasi 1 olan karakteri ekrana yazdirir.
-# print(greeting[3]) # Index numarasi 3 olan karakteri ekrana yazdirir.
-# print(len(greeting)) # Stringin uzunlugunu hesaplar ve length degiskenine atar.
-# print(greeting[length-1]) # Stringin son karakteri ekrana yazdirir.
-# print(greeting[-1]) # Stringin son karakteri ekrana yazdirir. Greeting[length-1] ile ayni islemi yapar.
-# print(greeting[2:5]) # Index numarasi 2 ile 5 arasindaki karakterleri ekrana yazdirir. (5 dahil degil)
-# print(greeting[3:]) # Index numarasi 3 ile 16 arasindaki karakterleri ekrana yazdirir. (16 dahil degil)
-# print(greeting[:16]) # Index numarasi 0 ile 16 arasindaki karakterleri ekrana yazdirir. (16 dahil degil)
-# print(greeting[2:40:2]) # Index numarasi 2 ile 40 arasindaki karakterleri ekrana yazdirir. (40 dahil degil) Ve bu karakterleri 2'ser atlayarak ekrana yazdirir.
+# print(greeting[0])  # Prints the character at index 0.
+# print(greeting[1])  # Prints the character at index 1.
+# print(greeting[3])  # Prints the character at index 3.
+# print(len(greeting))  # Prints the length of the string.
+# print(greeting[length-1])  # Prints the last character of the string.
+# print(greeting[-1])  # Prints the last character, just like greeting[length-1].
+# print(greeting[2:5])  # Prints characters from index 2 up to, but not including, 5.
+# print(greeting[3:])  # Prints characters from index 3 to the end.
+# print(greeting[:16])  # Prints characters from the beginning up to, but not including, index 16.
+# print(greeting[2:40:2])  # Prints every second character from index 2 up to, but not including, 40.

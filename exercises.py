@@ -1,32 +1,32 @@
-yas = int(input("Yaşınızı giriniz: "))
-isim = input("İsminizi giriniz: ")
+age = int(input("Enter your age: "))
+name = input("Enter your name: ")
 
-print("Merhaba " + isim + ", yaşınız " + str(yas) + " yaşında.")
-
-
-say1 = int(input("1. sayıyı giriniz: "))
-say2 = int(input("2. sayıyı giriniz: "))
-toplam = say1 + say2
-fark = say1 - say2
-carpim = say1 * say2
-bolum = say1 / say2
-print("Toplam: " + str(toplam))
-print("Fark: " + str(fark))
-print("Çarpım: " + str(carpim))
-print("Bölüm: " + str(bolum))
+print("Hello " + name + ", you are " + str(age) + " years old.")
 
 
-urun_fiyati = float(input("Ürün fiyatını giriniz: "))
-adet = int(input("Adet sayısını giriniz: "))
+number1 = int(input("Enter the first number: "))
+number2 = int(input("Enter the second number: "))
+total = number1 + number2
+difference = number1 - number2
+product = number1 * number2
+quotient = number1 / number2
+print("Sum: " + str(total))
+print("Difference: " + str(difference))
+print("Product: " + str(product))
+print("Quotient: " + str(quotient))
 
-toplam_fiyat = urun_fiyati * adet
-print("Toplam Fiyat: " + str(toplam_fiyat))
+
+product_price = float(input("Enter the product price: "))
+quantity = int(input("Enter the quantity: "))
+
+total_price = product_price * quantity
+print("Total price: " + str(total_price))
 
 
-order1 = float(input("Sipariş 1 fiyatını giriniz: "))
-order2 = float(input("Sipariş 2 fiyatını giriniz: "))
-order3 = float(input("Sipariş 3 fiyatını giriniz: "))
+order1 = float(input("Enter the price of the first order: "))
+order2 = float(input("Enter the price of the second order: "))
+order3 = float(input("Enter the price of the third order: "))
 
 total_order = order1 + order2 + order3
-print("Toplam Sipariş Tutarı: " + str(total_order))
+print("Total order amount: " + str(total_order))
 print(type(total_order))
